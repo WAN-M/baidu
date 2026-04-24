@@ -1,0 +1,8 @@
+{
+  "models": [
+    "Qwen/Qwen2.5-7B",
+    "THUDM/chatglm3-6b",
+    "bert-base-uncased",
+    "deepseek-ai/DeepSeek-V4-Pro"
+  ]
+}

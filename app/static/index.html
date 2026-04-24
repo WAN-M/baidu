@@ -1,0 +1,37 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hugging Face 模型监控</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <section class="panel top">
+      <h1>Hugging Face 模型监控仪表盘</h1>
+      <form id="addModelForm">
+        <input id="repoInput" type="text" placeholder="输入 Repo ID，例如 Qwen/Qwen2.5-7B" />
+        <button type="submit">新增监控</button>
+      </form>
+      <p id="message"></p>
+    </section>
+
+    <section class="panel">
+      <h2>当前指标</h2>
+      <table id="currentTable">
+        <thead>
+          <tr>
+            <th>Repo ID</th>
+            <th>Likes</th>
+            <th>Downloads</th>
+            <th>更新时间(UTC)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
